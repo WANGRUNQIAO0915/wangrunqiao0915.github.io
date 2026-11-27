@@ -5,7 +5,7 @@ const DATA = {
       "title": "One mountainous city, diverse topographic contexts: Relationships between urban spatial characteristics and land surface temperature across a topographic gradient.",
       "authors": "Wang, R., Yang, B., Zhou, L.*, Wang, S., Wang, X., Wu, W., Wu, R., Zhao, H.",
       "venue": "Sustainable Cities and Society",
-      "state": "在审 · 第一作者",
+      "state": "返修（大修） · 第一作者",
       "featured": true,
       "index": "SCI 1区 Top",
       "links": []
